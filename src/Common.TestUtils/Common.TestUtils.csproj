@@ -8,7 +8,7 @@
 
     <ItemGroup>
         <PackageReference Include="Autofac.Extras.FakeItEasy" Version="7.0.0"/>
-        <PackageReference Include="AutoMapper" Version="12.0.1"/>
+        <PackageReference Include="AutoMapper" Version="15.1.1"/>
         <PackageReference Include="AWSSDK.DynamoDBv2" Version="3.7.203.7"/>
         <PackageReference Include="AWSSDK.S3" Version="3.7.205.22" />
         <PackageReference Include="AWSSDK.SQS" Version="3.7.200.64"/>
